@@ -15,6 +15,7 @@ My research focuses on Trustworthy AI Systems, spanning AI infrastructure, the m
 
 News
 ======
+* [Nov. 2026] Our poster 'Privacy-Preserving Split Learning for Federated LLM Fine-Tuning' was accepted for presentation at **NVIDIA GTC Washington, D.C.** in December 2026. We thank NVIDIA for providing hardware to support this research.
 * [Sep. 2026] Our paper 'Aegis: Generative Gradient Masking for Privacy-Preserving Medical Federated Learning' was accepted by the Conference on Neural Information Processing Systems (**NeurIPS 2026**).
 * [Aug. 2026] I received my Ph.D. in Computer Science from Virginia Tech. My dissertation is [*Building Trustworthy Machine Learning Systems for Security: From Federated Learning to Agentic AI*](https://vtechworks.lib.vt.edu/items/ece8a020-eed5-410a-91aa-76f2b1ebb94c).
 * [Aug. 2026] Our paper 'Trusting What You Cannot See: Auditable Fine-Tuning and Inference for Proprietary AI' was published at the 35th USENIX Security Symposium (**USENIX Security 2026**).
